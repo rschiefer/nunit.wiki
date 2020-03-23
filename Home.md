@@ -1,2 +1,2 @@
 Welcome to the nunit wiki!
-test
+test2
